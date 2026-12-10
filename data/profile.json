@@ -1,0 +1,72 @@
+{
+  "header": {
+    "name": "Animesh Singh",
+    "tagline": "backend engineer — I build the parts that have to stay up.",
+    "command": "curl -i https://github.com/Animesh0764",
+    "response": [
+      "HTTP/2 200",
+      "x-role: software engineer @ SalaryBox",
+      "x-builds: event pipelines · rate limiters · agent infra · dev tools",
+      "x-stack: python · go · typescript · postgres · redis · kafka · aws",
+      "x-shipped: 104-tool devkit · mac menu-bar app · npm packages",
+      "x-hint: scroll down. this profile is an API ↓"
+    ]
+  },
+  "whoami": {
+    "name": "Animesh Singh",
+    "role": "Software Engineer @ SalaryBox",
+    "focus": ["backend systems", "agent infrastructure", "developer tools"],
+    "previously": ["Toddle", "GoCricit"],
+    "education": "B.Tech CSE, JUIT Waknaghat",
+    "portfolio": "https://animesh-singh-portfolio.vercel.app",
+    "contact": "animeshbksingh@outlook.com",
+    "x": "https://x.com/animesh_0764"
+  },
+  "stack": {
+    "daily": ["python", "typescript", "postgresql", "redis", "docker", "aws"],
+    "systems": ["go", "kafka", "c++"],
+    "patterns": ["event-driven / CQRS", "rate limiting", "RAG + multi-agent routing", "sandboxed code execution"],
+    "editor_opinion": "the best stack is the one you can debug at 3am"
+  },
+  "now": {
+    "building": "agent infrastructure at SalaryBox + toolshed on the side",
+    "learning": "loop engineering: agents that run long, check themselves and ship"
+  },
+  "routes": {
+    "/whoami": "GET",
+    "/stack": "GET",
+    "/projects": "GET",
+    "/now": "GET",
+    "/guestbook": "POST",
+    "/hire": "POST"
+  },
+  "endpoints": [
+    {"method": "GET",  "path": "/whoami",    "does": "who I am, as JSON"},
+    {"method": "GET",  "path": "/now",       "does": "what I'm building this week + my live commit streak"},
+    {"method": "GET",  "path": "/projects",  "does": "everything below, machine-readable"},
+    {"method": "GET",  "path": "/stack",     "does": "what I reach for, and why"},
+    {"method": "POST", "path": "/guestbook", "does": "leave a one-liner. it shows up on this page"},
+    {"method": "POST", "path": "/hire",      "does": "stays open and pings me. I reply myself"},
+    {"method": "BREW", "path": "/coffee",    "does": "<sub>don't.</sub>"}
+  ],
+  "projects": [
+    {"name": "toolshed", "url": "https://toolshed.co.in",
+     "what": "104 developer tools written once, shipped three ways: in the browser (zero uploads), as a CLI, and as an MCP server agents can call",
+     "stack": "TypeScript · npm · MCP"},
+    {"name": "food-ordering-system", "url": "https://github.com/Animesh0764/food-ordering-system",
+     "what": "event-driven delivery backend: Kafka as the event bus, CQRS, Redis geo-index matching the nearest driver within 5 km",
+     "stack": "Go · Kafka · Redis · Postgres"},
+    {"name": "multi-agent-RAG-system", "url": "https://github.com/Animesh0764/multi-agent-RAG-system",
+     "what": "RAG without context leakage: one isolated vector store and one specialised agent per domain, with a router picking the model",
+     "stack": "Python · ChromaDB · LLM routing"},
+    {"name": "pg-rate-limit", "url": "https://github.com/Animesh0764/pg-rate-limit-npm-package",
+     "what": "rate limiting on the Postgres you already run. no Redis. Express, Fastify, Next.js, Hono",
+     "stack": "TypeScript · npm"},
+    {"name": "latency-framework", "url": "https://github.com/Animesh0764/latency-framework",
+     "what": "measures p50 → p99.99 properly: rdtsc timers, HDR histograms, coordinated-omission correction",
+     "stack": "C++ · header-only"},
+    {"name": "mac-belt", "url": "https://github.com/Animesh0764/mac-belt",
+     "what": "eight small Mac tools behind one menu-bar icon: keep-awake, clipboard that forgets OTPs, OCR text grab…",
+     "stack": "Swift · Homebrew"}
+  ]
+}
