@@ -19,5 +19,5 @@
 <text x="28" y="146" class="m">90d ago</text>
 <text x="832" y="146" class="m" text-anchor="end">today</text>
 <text x="28.0" y="190" class="v">99</text><text x="28.0" y="208" class="l">contributions · 30d</text><line x1="174.8" y1="166" x2="174.8" y2="208" stroke="#d1d9e0"/><text x="188.8" y="190" class="v">17/30</text><text x="188.8" y="208" class="l">active days</text><line x1="335.6" y1="166" x2="335.6" y2="208" stroke="#d1d9e0"/><text x="349.6" y="190" class="v">0d</text><text x="349.6" y="208" class="l">current streak</text><line x1="496.4" y1="166" x2="496.4" y2="208" stroke="#d1d9e0"/><text x="510.4" y="190" class="v">0</text><text x="510.4" y="208" class="l">api requests served</text><line x1="657.2" y1="166" x2="657.2" y2="208" stroke="#d1d9e0"/><text x="671.2" y="190" class="v">—</text><text x="671.2" y="208" class="l">api p50 latency</text>
-<text x="28" y="236" class="m" opacity=".8">regenerated 2026-12-20 05:14 UTC · scripts/readme.py on GitHub Actions</text>
+<text x="28" y="236" class="m" opacity=".8">regenerated 2026-12-20 12:31 UTC · scripts/readme.py on GitHub Actions</text>
 </svg>
